@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hesham Khaled | هشام خالد — عقارات القاهرة الجديدة</title>
+<meta name="description" content="عروض حقيقية في سراي وتاج سيتي وماونتن فيو والعاصمة — مقدمات وأسعار وتقسيط من غير لف ودوران. للتفاصيل والحجز واتساب: 01055585497">
+<meta property="og:title" content="Hesham Khaled | هشام خالد — عقارات القاهرة الجديدة">
+<meta property="og:description" content="عروض حقيقية في سراي وتاج سيتي وماونتن فيو والعاصمة — مقدمات وأسعار وتقسيط من غير لف ودوران">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#06121f">
+<style>
+  :root{
+    --bg:#06121f;
+    --ink:#f2f7fb;
+    --muted:#a9c2d4;
+    --accent:#22d3ee;
+    --accent-2:#2dd4bf;
+    --wa:#25d366;
+    --wa-dark:#128c4b;
+    --glass:rgba(255,255,255,.07);
+    --glass-strong:rgba(255,255,255,.11);
+    --stroke:rgba(255,255,255,.16);
+    --radius:20px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Noto Sans Arabic",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    min-height:100vh;
+    line-height:1.6;
+    overflow-x:hidden;
+    position:relative;
+  }
+  /* خلفية زجاجية سائلة */
+  .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:
+    radial-gradient(120% 90% at 85% -10%,#0e3a52 0%,transparent 55%),
+    radial-gradient(110% 80% at 0% 110%,#07332f 0%,transparent 55%),
+    linear-gradient(160deg,#081a2c 0%,#06121f 45%,#04101c 100%);}
+  .orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55}
+  .orb.a{width:340px;height:340px;background:#0ea5c6;top:-120px;inset-inline-start:-80px}
+  .orb.b{width:300px;height:300px;background:#0d9488;bottom:-110px;inset-inline-end:-70px}
+  .orb.c{width:180px;height:180px;background:#155e8a;top:42%;inset-inline-end:-90px;opacity:.4}
+
+  .wrap{max-width:520px;margin:0 auto;padding:34px 18px 40px}
+
+  /* الهيدر */
+  header{text-align:center;margin-bottom:26px}
+  .monogram{
+    width:92px;height:92px;margin:0 auto 16px;border-radius:28px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:34px;font-weight:800;letter-spacing:1px;color:#eafcff;
+    background:linear-gradient(145deg,rgba(34,211,238,.28),rgba(45,212,191,.14));
+    border:1px solid var(--stroke);
+    box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  }
+  h1{font-size:27px;font-weight:800;line-height:1.35}
+  h1 .latin{display:block;font-size:15px;font-weight:700;letter-spacing:2.5px;color:var(--accent);direction:ltr;margin-bottom:2px}
+  .tagline{color:var(--muted);font-size:15.5px;margin-top:10px;padding:0 6px}
+  .tagline strong{color:var(--ink);font-weight:700}
+
+  /* زر الواتساب الرئيسي */
+  .cta-wa{
+    display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;
+    background:linear-gradient(135deg,var(--wa) 0%,var(--wa-dark) 100%);
+    border-radius:var(--radius);padding:17px 20px;margin-bottom:14px;
+    box-shadow:0 16px 36px rgba(37,211,102,.28),inset 0 1px 0 rgba(255,255,255,.4);
+    transition:transform .15s ease,box-shadow .15s ease;
+  }
+  .cta-wa:active{transform:scale(.98)}
+  .cta-wa svg{flex:0 0 auto}
+  .cta-wa .t1{font-size:19px;font-weight:800;line-height:1.3}
+  .cta-wa .t2{font-size:14px;opacity:.92;direction:ltr;text-align:right;letter-spacing:.5px}
+  .cta-wa .arrow{margin-inline-start:auto;font-size:22px;opacity:.9}
+
+  /* عناوين الأقسام */
+  .sec-title{
+    display:flex;align-items:center;gap:10px;margin:30px 2px 14px;
+    font-size:17px;font-weight:800;color:var(--ink);
+  }
+  .sec-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--stroke),transparent)}
+  .sec-title .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);flex:0 0 auto}
+
+  /* كروت العروض */
+  .offer{
+    display:block;text-decoration:none;color:var(--ink);
+    background:var(--glass);border:1px solid var(--stroke);border-radius:var(--radius);
+    padding:16px 18px;margin-bottom:12px;position:relative;overflow:hidden;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 12px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.14);
+    transition:transform .15s ease,background .15s ease;
+  }
+  .offer:active{transform:scale(.985);background:var(--glass-strong)}
+  .offer::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:4px;
+    background:linear-gradient(180deg,var(--accent),var(--accent-2))}
+  .offer h3{font-size:18px;font-weight:800;line-height:1.4}
+  .offer h3 .en{direction:ltr;unicode-bidi:embed}
+  .offer p{color:var(--muted);font-size:14.5px;margin-top:4px}
+  .offer .price{color:var(--accent);font-weight:800}
+  .offer .go{
+    display:inline-flex;align-items:center;gap:6px;margin-top:10px;
+    font-size:13.5px;font-weight:700;color:#0b2b1a;
+    background:linear-gradient(135deg,#4be38a,var(--wa));
+    padding:5px 13px;border-radius:999px;
+  }
+
+  /* روابط المنصات */
+  .links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .link{
+    display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);
+    background:var(--glass);border:1px solid var(--stroke);border-radius:16px;
+    padding:15px 14px;min-height:58px;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 10px 24px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.12);
+    transition:transform .15s ease,background .15s ease;
+  }
+  .link:active{transform:scale(.97);background:var(--glass-strong)}
+  .link .ic{
+    flex:0 0 auto;width:38px;height:38px;border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(145deg,rgba(34,211,238,.22),rgba(45,212,191,.12));
+    border:1px solid var(--stroke);
+  }
+  .link .lbl{font-size:15px;font-weight:700;line-height:1.35}
+  .link .sub{display:block;font-size:12px;font-weight:400;color:var(--muted);direction:ltr;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px}
+  .link.wide{grid-column:1/-1}
+
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:34px;line-height:1.9}
+  footer .brand{color:var(--ink);font-weight:700}
+  footer a{color:var(--accent);text-decoration:none;direction:ltr;unicode-bidi:embed}
+
+  @media (min-width:640px){
+    .wrap{padding-top:48px}
+    h1{font-size:30px}
+    .cta-wa:hover{transform:translateY(-2px);box-shadow:0 20px 42px rgba(37,211,102,.34),inset 0 1px 0 rgba(255,255,255,.4)}
+    .offer:hover,.link:hover{background:var(--glass-strong)}
+  }
+  @media (max-width:360px){
+    .links{grid-template-columns:1fr}
+    h1{font-size:24px}
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
+
+<main class="wrap">
+
+  <header>
+    <div class="monogram" aria-hidden="true">HK</div>
+    <h1><span class="latin">HESHAM KHALED</span>هشام خالد — عقارات القاهرة الجديدة</h1>
+    <p class="tagline">عروض حقيقية في <strong>سراي</strong> و<strong>تاج سيتي</strong> و<strong>ماونتن فيو</strong> و<strong>العاصمة</strong> — مقدمات وأسعار وتقسيط من غير لف ودوران</p>
+  </header>
+
+  <a class="cta-wa" href="https://wa.me/201055585497" target="_blank" rel="noopener">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.07.81.82-3-.2-.31a8.08 8.08 0 0 1-1.24-4.31c0-4.47 3.64-8.1 8.12-8.1 4.47 0 8.1 3.63 8.1 8.1 0 4.48-3.63 8.12-8.1 8.12zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.95-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.73-.65-1.21-1.44-1.35-1.69-.14-.24-.02-.37.11-.5.11-.11.24-.28.37-.43.12-.14.16-.24.24-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.05 0 1.21.88 2.37 1 2.53.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.44-.59 1.65-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.47-.28z"/></svg>
+    <span>
+      <span class="t1">كلّمنا واتساب على طول</span><br>
+      <span class="t2">01055585497</span>
+    </span>
+    <span class="arrow" aria-hidden="true">‹</span>
+  </a>
+
+  <h2 class="sec-title"><span class="dot"></span>أقوى العروض دلوقتي</h2>
+
+  <a class="offer" href="https://wa.me/201055585497" target="_blank" rel="noopener">
+    <h3>سراي — جار مدينتي على طريق السويس</h3>
+    <p>مقدم يبدأ <span class="price">400 ألف</span> بس — 5% وتقسيط على 13 سنة، وخصم كاش يعدي 50%</p>
+    <span class="go">اسأل عن التفاصيل واتساب</span>
+  </a>
+
+  <a class="offer" href="https://wa.me/201055585497" target="_blank" rel="noopener">
+    <h3>تاج سيتي — قدام مطار القاهرة</h3>
+    <p>مقدم <span class="price">600 ألف</span> وتقسيط على 8 سنين — كمبوند ساكن وجاهز للمعاينة</p>
+    <span class="go">اسأل عن التفاصيل واتساب</span>
+  </a>
+
+  <a class="offer" href="https://wa.me/201055585497" target="_blank" rel="noopener">
+    <h3><span class="en">Mountain View 1.1</span> — التجمع الخامس</h3>
+    <p><span class="price">استلام فوري متشطب</span> — 140م، 3 أوض، في قلب التجمع الخامس</p>
+    <span class="go">اسأل عن التفاصيل واتساب</span>
+  </a>
+
+  <a class="offer" href="https://wa.me/201055585497" target="_blank" rel="noopener">
+    <h3><span class="en">Green Avenue</span> — العاصمة الإدارية R7</h3>
+    <p><span class="price">استلام فوري متشطب</span> — مقدم 10% = مليون و200 ألف، والباقي على 10 سنين بدون دفعات</p>
+    <span class="go">اسأل عن التفاصيل واتساب</span>
+  </a>
+
+  <h2 class="sec-title"><span class="dot"></span>تابعنا في كل حتة</h2>
+
+  <nav class="links">
+    <a class="link wide" href="https://whatsapp.com/channel/0029Vb9je8CHwXb85WnL353G" target="_blank" rel="noopener">
+      <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#4be38a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11a8 8 0 0 1 8 8"/><path d="M4 5a14 14 0 0 1 14 14"/><circle cx="5" cy="19" r="1.6" fill="#4be38a" stroke="none"/></svg></span>
+      <span class="lbl">قناة واتساب العروض<span class="sub">عروض يومية على واتساب</span></span>
+    </a>
+
+    <a class="link wide" href="https://www.facebook.com/groups/2260406947854931" target="_blank" rel="noopener">
+      <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5S13.9 16 14.5 19"/><circle cx="17" cy="9" r="2.6"/><path d="M16.2 14.6c2.2.2 3.8 1.6 4.3 4"/></svg></span>
+      <span class="lbl">جروب فيسبوك — عروض عقارات القاهرة الجديدة<span class="sub">انضم وشوف العروض أول بأول</span></span>
+    </a>
+
+    <a class="link" href="https://www.facebook.com/hesham.khaled.165470" target="_blank" rel="noopener">
+      <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#5aa9ff" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2V2.5h-2.9C11.6 2.5 10.5 4.4 10.5 6.5v2H8v3.4h2.5v9.6H14v-9.6h2.6l.4-3.4H14z"/></svg></span>
+      <span class="lbl">فيسبوك<span class="sub">Hesham Khaled</span></span>
+    </a>
+
+    <a class="link" href="https://www.instagram.com/hesham_khaled_seif" target="_blank" rel="noopener">
+      <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="#f472b6" stroke="none"/></svg></span>
+      <span class="lbl">إنستجرام<span class="sub">@hesham_khaled_seif</span></span>
+    </a>
+
+    <a class="link" href="https://www.tiktok.com/@xheshamsaifx" target="_blank" rel="noopener">
+      <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="#eafcff" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.2 2.7-3.1V3h3.1z"/></svg></span>
+      <span class="lbl">تيك توك<span class="sub">@xheshamsaifx</span></span>
+    </a>
+
+    <a class="link" href="https://www.youtube.com/@HeshamKhaledRealEstate" target="_blank" rel="noopener">
+      <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="#ff5a5a" aria-hidden="true"><path d="M22 8.2a2.8 2.8 0 0 0-2-2C18.3 5.8 12 5.8 12 5.8s-6.3 0-8 .4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12 29 29 0 0 0 2 15.8a2.8 2.8 0 0 0 2 2c1.7.4 8 .4 8 .4s6.3 0 8-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-3.8 29 29 0 0 0-.4-3.8zM9.8 15.1V8.9L15.5 12l-5.7 3.1z"/></svg></span>
+      <span class="lbl">يوتيوب<span class="sub">@HeshamKhaledRealEstate</span></span>
+    </a>
+
+    <a class="link wide" href="https://x.com/HeshamKhal51182" target="_blank" rel="noopener">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="#eafcff" aria-hidden="true"><path d="M17.9 3H21l-6.8 7.8L22.2 21h-6.3l-4.9-6.4L5.4 21H2.2l7.3-8.3L2.4 3h6.4l4.4 5.9L17.9 3zm-1.1 16.1h1.7L7.6 4.8H5.8l11 14.3z"/></svg></span>
+      <span class="lbl">إكس (تويتر)<span class="sub">@HeshamKhal51182</span></span>
+    </a>
+  </nav>
+
+  <footer>
+    <span class="brand">Hesham Khaled | هشام خالد</span><br>
+    عقارات القاهرة الجديدة — سراي • تاج سيتي • ماونتن فيو • العاصمة<br>
+    للتفاصيل والحجز واتساب: <a href="https://wa.me/201055585497" target="_blank" rel="noopener">01055585497</a>
+  </footer>
+
+</main>
+</body>
+</html>
